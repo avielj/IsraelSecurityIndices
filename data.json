@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:30:03Z",
+  "updatedAt": "2026-12-01T15:45:03Z",
   "okCount": 5,
   "total": 5,
   "indices": [
@@ -14,7 +14,7 @@
       "positive": true,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-01T15:30:03Z"
+      "lastOkAt": "2026-12-01T15:45:03Z"
     },
     {
       "name": "תשתיות לאומיות",
@@ -27,7 +27,7 @@
       "positive": true,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-01T15:30:03Z"
+      "lastOkAt": "2026-12-01T15:45:03Z"
     },
     {
       "name": "אינדקס תעשיות ביטחוניות ישראל",
@@ -40,20 +40,20 @@
       "positive": true,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-01T15:30:03Z"
+      "lastOkAt": "2026-12-01T15:45:03Z"
     },
     {
       "name": "מדד ת\"א טכנולוגיה 35",
       "short": "TECH35",
       "url": "https://www.bizportal.co.il/capitalmarket/indices/performance/790",
       "tapUrl": "https://www.bizportal.co.il/capitalmarket/indices/performance/790",
-      "price": "2,036.02",
-      "pct": "+1.85%",
-      "pctNum": 1.85,
+      "price": "2,039.05",
+      "pct": "+2.00%",
+      "pctNum": 2.0,
       "positive": true,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-01T15:30:03Z"
+      "lastOkAt": "2026-12-01T15:45:03Z"
     },
     {
       "name": "אינדקס חברות ניהול השקעות ומסחר בישראל",
@@ -66,7 +66,7 @@
       "positive": true,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-01T15:30:03Z"
+      "lastOkAt": "2026-12-01T15:45:03Z"
     }
   ]
 }
