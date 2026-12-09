@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:45:03Z",
+  "updatedAt": "2026-12-09T13:00:02Z",
   "okCount": 5,
   "total": 5,
   "indices": [
@@ -8,65 +8,65 @@
       "short": "BITCHONI",
       "url": "https://www.bizportal.co.il/capitalmarket/indices/generalview/785",
       "tapUrl": "https://www.bizportal.co.il/capitalmarket/indices/generalview/785",
-      "price": "3,147.93",
+      "price": "3,147.89",
       "pct": "+1.51%",
       "pctNum": 1.51,
       "positive": true,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-09T12:45:03Z"
+      "lastOkAt": "2026-12-09T13:00:02Z"
     },
     {
       "name": "תשתיות לאומיות",
       "short": "TASHTIOT",
       "url": "https://www.bizportal.co.il/capitalmarket/indices/generalview/2126",
       "tapUrl": "https://www.bizportal.co.il/capitalmarket/indices/generalview/2126",
-      "price": "5,331.31",
-      "pct": "-0.55%",
-      "pctNum": -0.55,
+      "price": "5,344.43",
+      "pct": "-0.30%",
+      "pctNum": -0.3,
       "positive": false,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-09T12:45:03Z"
+      "lastOkAt": "2026-12-09T13:00:02Z"
     },
     {
       "name": "אינדקס תעשיות ביטחוניות ישראל",
       "short": "TAASIYOT",
       "url": "https://www.bizportal.co.il/capitalmarket/indices/generalview/2160",
       "tapUrl": "https://www.bizportal.co.il/capitalmarket/indices/generalview/2160",
-      "price": "6,263.06",
-      "pct": "+1.31%",
-      "pctNum": 1.31,
+      "price": "6,265.64",
+      "pct": "+1.35%",
+      "pctNum": 1.35,
       "positive": true,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-09T12:45:03Z"
+      "lastOkAt": "2026-12-09T13:00:02Z"
     },
     {
       "name": "מדד ת\"א טכנולוגיה 35",
       "short": "TECH35",
       "url": "https://www.bizportal.co.il/capitalmarket/indices/performance/790",
       "tapUrl": "https://www.bizportal.co.il/capitalmarket/indices/performance/790",
-      "price": "2,070.92",
-      "pct": "-0.33%",
-      "pctNum": -0.33,
+      "price": "2,074.29",
+      "pct": "-0.17%",
+      "pctNum": -0.17,
       "positive": false,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-09T12:45:03Z"
+      "lastOkAt": "2026-12-09T13:00:02Z"
     },
     {
       "name": "אינדקס חברות ניהול השקעות ומסחר בישראל",
       "short": "INVEST",
       "url": "https://www.bizportal.co.il/capitalmarket/indices/generalview/2155",
       "tapUrl": "https://www.bizportal.co.il/capitalmarket/indices/generalview/2155",
-      "price": "8,108.15",
-      "pct": "+0.11%",
-      "pctNum": 0.11,
+      "price": "8,131.78",
+      "pct": "+0.40%",
+      "pctNum": 0.4,
       "positive": true,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-09T12:45:03Z"
+      "lastOkAt": "2026-12-09T13:00:02Z"
     }
   ]
 }
