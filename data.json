@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:15:03Z",
+  "updatedAt": "2026-12-10T08:30:03Z",
   "okCount": 2,
   "total": 5,
   "indices": [
@@ -8,13 +8,13 @@
       "short": "BITCHONI",
       "url": "https://www.bizportal.co.il/capitalmarket/indices/generalview/785",
       "tapUrl": "https://www.bizportal.co.il/capitalmarket/indices/generalview/785",
-      "price": "3,179.58",
-      "pct": "+0.09%",
-      "pctNum": 0.09,
-      "positive": true,
+      "price": "3,175.42",
+      "pct": "-0.04%",
+      "pctNum": -0.04,
+      "positive": false,
       "ok": true,
       "stale": false,
-      "lastOkAt": "2026-12-10T08:15:03Z"
+      "lastOkAt": "2026-12-10T08:30:03Z"
     },
     {
       "name": "תשתיות לאומיות",
@@ -25,8 +25,8 @@
       "pct": "-0.73%",
       "pctNum": -0.73,
       "positive": false,
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "lastOkAt": "2026-12-10T08:15:03Z"
     },
     {
@@ -51,9 +51,9 @@
       "pct": "+0.00%",
       "pctNum": 0.0,
       "positive": true,
-      "ok": false,
-      "stale": true,
-      "lastOkAt": "2026-12-10T08:00:03Z"
+      "ok": true,
+      "stale": false,
+      "lastOkAt": "2026-12-10T08:30:03Z"
     },
     {
       "name": "אינדקס חברות ניהול השקעות ומסחר בישראל",
